@@ -1,0 +1,6 @@
+{
+  "name": "GeoShift BLR",
+  "description": "Precision Bengaluru GPS mock location app with Pin & Teleport, live location lock, local favorites, and Google Maps showcase optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

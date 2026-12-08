@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">GeoShift BLR</string>
+
+    <!-- Status Pills -->
+    <string name="status_idle">Idle · Real GPS Active</string>
+    <string name="status_teleported">Teleported · Mode 1</string>
+    <string name="status_locked">Location Locked · Mode 2</string>
+
+    <!-- Mode Switcher -->
+    <string name="mode_pin_teleport">Pin &amp; Teleport</string>
+    <string name="mode_lock_live">Lock Live</string>
+    <string name="badge_recommended">Primary</string>
+
+    <!-- Search & Map Controls -->
+    <string name="search_placeholder">Search Bengaluru area, landmark, or PIN…</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_search_icon">Search locations</string>
+    <string name="cd_toggle_map_layer">Switch standard and satellite map view</string>
+    <string name="cd_recenter_bengaluru">Recenter on Bengaluru</string>
+    <string name="cd_setup_helper">Mock location setup guide</string>
+    <string name="cd_save_favorite">Save location to favorites</string>
+    <string name="cd_delete_favorite">Delete saved favorite</string>
+    <string name="cd_open_google_maps">Open Google Maps</string>
+
+    <!-- Bottom Sheet Controls -->
+    <string name="tab_bengaluru_presets">Bengaluru Presets</string>
+    <string name="tab_saved_favorites">Saved Pins</string>
+    <string name="btn_set_this_location">Set This Location</string>
+    <string name="btn_update_location">Update Teleported Pin</string>
+    <string name="btn_stop_teleport">Stop Teleport</string>
+    <string name="btn_lock_current_location">Lock Current Location</string>
+    <string name="btn_unlock_resume">Unlock &amp; Resume GPS</string>
+    <string name="btn_detect_live_gps">Detect Real GPS</string>
+    <string name="btn_open_maps">Open Google Maps</string>
+
+    <!-- Coordinate Readout & Telemetry -->
+    <string name="label_latitude">LAT</string>
+    <string name="label_longitude">LNG</string>
+    <string name="label_accuracy">ACC</string>
+    <string name="label_altitude">ALT</string>
+    <string name="resolving_address">Resolving Bengaluru address…</string>
+    <string name="tap_map_hint">Tap anywhere on the map to drop a precision pin</string>
+    <string name="empty_favorites_hint">Bookmark any pinned Bengaluru spot to build your custom demo list.</string>
+
+    <!-- Mode 2 Copy -->
+    <string name="mode2_ready_title">Real-Time GPS Fix Ready</string>
+    <string name="mode2_waiting_title">Detecting Live GPS Position…</string>
+    <string name="mode2_permission_title">Location Permission Required</string>
+    <string name="mode2_permission_body">Grant precise location access so GeoShift BLR can detect your real GPS position before locking it.</string>
+    <string name="mode2_locked_note">Your blue dot is frozen at this spot in Google Maps even if you move.</string>
+    <string name="btn_grant_permission">Grant Location Permission</string>
+
+    <!-- Save Favorite Dialog -->
+    <string name="dialog_save_favorite_title">Save Favorite Pin</string>
+    <string name="dialog_save_favorite_label">Pin Label</string>
+    <string name="dialog_save_favorite_placeholder">e.g. Client Office, Demo Start</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- 2-Step Setup Helper -->
+    <string name="setup_title">Enable Mock Location (2 Steps)</string>
+    <string name="setup_subtitle">Android requires selecting GeoShift BLR in Developer Options so Google Maps accepts simulated GPS coordinates.</string>
+    <string name="setup_step1_title">1. Open Developer Options</string>
+    <string name="setup_step1_body">Tap below to open Developer Options. If not yet enabled, open About Phone and tap Build Number 7 times first.</string>
+    <string name="setup_step2_title">2. Select GeoShift BLR</string>
+    <string name="setup_step2_body">Scroll down to “Select mock location app” and choose GeoShift BLR from the list, then return here.</string>
+    <string name="setup_btn_open_dev_options">Open Developer Options</string>
+    <string name="setup_btn_recheck">Re-Check Status</string>
+    <string name="setup_status_ready">Mock location is enabled and ready!</string>
+    <string name="setup_status_not_ready">Not selected as mock location app yet.</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">Active Location Simulation</string>
+    <string name="notif_channel_desc">Shows active simulated Bengaluru location and lets you stop broadcasting from Google Maps.</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_title_teleported">Teleported: %1$s</string>
+    <string name="notif_title_locked">Location Locked: %1$s</string>
+</resources>
